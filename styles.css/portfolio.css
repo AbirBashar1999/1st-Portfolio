@@ -1,0 +1,63 @@
+*{ /* (*) all HTML element)*/
+    margin: 0px; 
+    padding: 0px;
+    box-sizing: border-box; /* padding ও border যোগ হলেও element-এর width/height বাড়বে না */
+}
+
+body{
+    background-color: rgba(255, 0, 0, 0);
+}
+
+
+.font-open-sans{
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+
+}
+
+.logo h2{
+    font-size: 45px;
+    font-weight: 900;
+}
+
+.color-orange{
+    color: #FD6E0A;
+    
+}
+
+.btn{
+    background-color: #FD6E0A;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    color: #ffffff;
+    font-weight: 500;
+}
+
+header{
+    background-color: #FFF8F3;
+    padding-top: 50px;
+   
+}
+nav{
+    width: 71%;
+    max-width: 1140px;
+    margin: 0px auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav .menu{ /*nav .menu → box এর decoration (shape, spacing, padding)।*/
+    display: flex;
+    list-style-type: none;
+    gap: 51px;
+    align-items: center;
+    
+}
+
+nav .menu a{ /*nav .menu a → box এর ভিতরের items (link এর font, color) decorate করা।*/
+    font-size: 20px;
+    color: #474747;
+    text-decoration: none;
+}
