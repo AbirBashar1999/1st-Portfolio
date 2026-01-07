@@ -33,6 +33,7 @@ body{
     font-size: 20px;
     color: #ffffff;
     font-weight: bold;
+    cursor: pointer;
 }
 
 .btn2{
@@ -44,11 +45,14 @@ body{
     font-size: 20px;
     color: #FD6E0A;
     font-weight: bold;
+    cursor: pointer;
 }
 
 header{
+    background: url("../images/developer.png"), url("../images/header_bg.png"); /* it will happen when we put 2 images */
+    background-repeat: no-repeat;
+    background-position: top left, bottom right; /* 1st and 2nd images position*/
     background-color: #FFF8F3;
-   
    
 }
 nav{
@@ -97,3 +101,12 @@ nav .menu a{ /*nav .menu a → box এর ভিতরের items (link এর 
 .hero-btn{
     display: flex;
 }
+
+#banner .bannar-image{ 
+  max-width: 584px;
+  margin: 0 0 -5px 0;
+  vertical-align: middle; /*to remove the gap in the bottom of the image, which is default browser style*/
+  
+}
+
+
